@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CyberShield AI — Streamlit starter
 
 This starter has three independent models:
@@ -69,3 +70,6 @@ streamlit run app.py
 - URL lexical models do not inspect webpage content, redirects, certificates, or live reputation.
 - Image models can fail on new image generators, compression, resizing, or screenshots. Treat outputs as risk indicators, not proof.
 - Check each dataset's license and permitted use before redistribution or deployment.
+=======
+# CyberShield_AI
+>>>>>>> bd218ec8e62b5d26b68e0e6e410794b44a74253d
