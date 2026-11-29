@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Dataset files (do not upload large datasets)
+datasets/
+
+# Model files (can be large; regenerate using training scripts)
+artifacts/*.pth
+artifacts/*.joblib
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# VS Code and system files
+.vscode/
+.DS_Store
+Thumbs.db
